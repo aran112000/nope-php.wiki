@@ -1,4 +1,3 @@
-# Welcome to the Nope Wiki!
 ## Table of contents
 * Installation
 * Configuration
